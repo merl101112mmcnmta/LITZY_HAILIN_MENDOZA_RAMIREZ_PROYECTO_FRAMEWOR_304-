@@ -1,0 +1,17 @@
+/*Estilos de toda la pagina*/
+body{
+background-color: #7a0f71;
+    font-family:Arial, sans-serif;
+}
+
+/*Estolilos de los articulos principales*/
+h1{
+    color: rgb(189,101,155);
+    font-size:32px;
+}
+
+/*Estilos de los parrafos */
+p{
+    color:rgb(201, 78, 198);
+    font-size: 18px;
+}

@@ -1,0 +1,15 @@
+table{
+    border-collapse: collapse;
+    border: 5px solid #5b3a1a;
+    margin: auto;
+}
+td{
+    width: 60px;
+    height: 60px;
+}
+.blanco{
+    background: #ffffff;
+}
+.negro{
+    background: #000000;
+}

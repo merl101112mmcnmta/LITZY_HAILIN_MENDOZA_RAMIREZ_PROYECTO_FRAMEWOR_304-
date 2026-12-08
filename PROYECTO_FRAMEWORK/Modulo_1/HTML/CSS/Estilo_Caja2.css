@@ -1,0 +1,15 @@
+.tarjeta {
+    width: 160px;
+    padding: 12px;
+    border: 2px solid steelblue;
+    margin-bottom: 12px;
+    background-color: aliceblue;
+}
+
+.destacada {
+    width: 160;
+    border: 2px solid steelblue;
+    
+    top: 8px;
+    left: 30px;
+}
